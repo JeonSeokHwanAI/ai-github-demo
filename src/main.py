@@ -1,10 +1,9 @@
-﻿GREETING_MESSAGE = "Hello AI + GitHub"
+from todo_app import run_app
 
 
-def print_greeting():
-    """Print the greeting message to the console."""
-    print(GREETING_MESSAGE)
+def main():
+    run_app()
 
 
 if __name__ == "__main__":
-    print_greeting()
+    main()
